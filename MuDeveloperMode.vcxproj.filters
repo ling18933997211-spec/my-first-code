@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\SQL">
+      <UniqueIdentifier>{761778a9-cf0f-49b1-8f33-990d5615459a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\SQL">
+      <UniqueIdentifier>{fabda6c3-fd16-4376-bbeb-e336cdbe5808}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CustomJoinSever">
+      <UniqueIdentifier>{4ae08f5d-505b-4e03-a467-7b4e04705eea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CustomJoinSever">
+      <UniqueIdentifier>{6e73cb71-f3a9-489c-933e-fc717e81fc7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CustomAHSever">
+      <UniqueIdentifier>{794521bf-d0c7-4eb6-bc68-3c3dea4ff747}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CustomAHSever">
+      <UniqueIdentifier>{72fd46da-d55f-4a44-b823-52001fcebaec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CustomGameServer">
+      <UniqueIdentifier>{3f480745-1d9d-4928-b8e0-f1dd5d46234b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CustomGameServer">
+      <UniqueIdentifier>{910d5743-50c0-4b3b-841f-18cfbbca7ab2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CustomClientServer">
+      <UniqueIdentifier>{857aced6-c790-41f0-b67e-a696a99d1d2e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CustomClientServer">
+      <UniqueIdentifier>{d24d7f64-fe41-40ea-8aeb-09e9c2990a34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CustomClientServer\ui">
+      <UniqueIdentifier>{03c32020-3b93-45ea-b657-179ddd516321}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CustomClientServer\ui">
+      <UniqueIdentifier>{8be7cdda-d52b-411c-9804-17f7e3776dda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CustomDSServer">
+      <UniqueIdentifier>{bbf90bfd-a57d-44ee-813a-fb5a2e91c0ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CustomDSServer">
+      <UniqueIdentifier>{e8d73950-961e-4628-8856-6fb933342585}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ReadScript.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SQLConnect.h">
+      <Filter>头文件\SQL</Filter>
+    </ClInclude>
+    <ClInclude Include="DelayHandler.h">
+      <Filter>头文件\SQL</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuery.h">
+      <Filter>头文件\SQL</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomJoinSever.h">
+      <Filter>头文件\CustomJoinSever</Filter>
+    </ClInclude>
+    <ClInclude Include="ProDef.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomAHSever.h">
+      <Filter>头文件\CustomAHSever</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomJobBalance.h">
+      <Filter>头文件\CustomGameServer</Filter>
+    </ClInclude>
+    <ClInclude Include="GameDefine.h">
+      <Filter>头文件\CustomGameServer</Filter>
+    </ClInclude>
+    <ClInclude Include="GameFunction.h">
+      <Filter>头文件\CustomGameServer</Filter>
+    </ClInclude>
+    <ClInclude Include="GameStruct.h">
+      <Filter>头文件\CustomGameServer</Filter>
+    </ClInclude>
+    <ClInclude Include="GameServer.h">
+      <Filter>头文件\CustomGameServer</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomClient.h">
+      <Filter>头文件\CustomClientServer</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUI3DRenderMng.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUIBase.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUIManager.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="UIControls.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="UIDefine.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUIWidgetTestSystem.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUISystem.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUIButton.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUIComboBox.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUIControlBase.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUIOptionButton.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUISmallListBox.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="NewUISmallScrollBar.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="ProtocolStruct.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="UIRenderText.h">
+      <Filter>头文件\CustomClientServer\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomDSSever.h">
+      <Filter>头文件\CustomDSServer</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuery.cpp">
+      <Filter>源文件\SQL</Filter>
+    </ClCompile>
+    <ClCompile Include="DelayHandler.cpp">
+      <Filter>源文件\SQL</Filter>
+    </ClCompile>
+    <ClCompile Include="SQLConnect.cpp">
+      <Filter>源文件\SQL</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomJoinSever.cpp">
+      <Filter>源文件\CustomJoinSever</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomAHSever.cpp">
+      <Filter>源文件\CustomAHSever</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomJobBalance.cpp">
+      <Filter>源文件\CustomGameServer</Filter>
+    </ClCompile>
+    <ClCompile Include="GameFunction.cpp">
+      <Filter>源文件\CustomGameServer</Filter>
+    </ClCompile>
+    <ClCompile Include="GameServer.cpp">
+      <Filter>源文件\CustomGameServer</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomClient.cpp">
+      <Filter>源文件\CustomClientServer</Filter>
+    </ClCompile>
+    <ClCompile Include="NewUIWidgetTestSystem.cpp">
+      <Filter>源文件\CustomClientServer\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="CItem_.cpp">
+      <Filter>源文件\CustomClientServer</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomDSSever.cpp">
+      <Filter>源文件\CustomDSServer</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

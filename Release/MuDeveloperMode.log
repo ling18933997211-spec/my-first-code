@@ -1,0 +1,67 @@
+﻿生成启动时间为 2026-05-25 20:21:17。
+     1>项目“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\MuDeveloperMode\MuDeveloperMode.vcxproj”在节点 2 上(rebuild 个目标)。
+     1>_PrepareForClean:
+         正在删除文件“Release\MuDeveloperMode.lastbuildstate”。
+       InitializeBuildStatus:
+         正在创建“Release\MuDeveloperMode.unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _WINDOWS /D _USRDLL /D MUDEVELOPERMODE_EXPORTS /D _WINDLL /D _MBCS /Gm- /EHsc /MT /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Yc"StdAfx.h" /Fp"Release\MuDeveloperMode.pch" /Fo"Release\\" /Fd"Release\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _WINDOWS /D _USRDLL /D MUDEVELOPERMODE_EXPORTS /D _WINDLL /D _MBCS /Gm- /EHsc /MT /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Release\MuDeveloperMode.pch" /Fo"Release\\" /Fd"Release\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt CItem_.cpp CQuery.cpp CustomAHSever.cpp CustomClient.cpp CustomDSSever.cpp CustomJobBalance.cpp CustomJoinSever.cpp DelayHandler.cpp GameFunction.cpp GameServer.cpp NewUIWidgetTestSystem.cpp SQLConnect.cpp
+         CItem_.cpp
+         CQuery.cpp
+         CustomAHSever.cpp
+         CustomClient.cpp
+         CustomDSSever.cpp
+         CustomJobBalance.cpp
+         CustomJoinSever.cpp
+         DelayHandler.cpp
+         GameFunction.cpp
+         GameServer.cpp
+         NewUIWidgetTestSystem.cpp
+         SQLConnect.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _WINDOWS /D _USRDLL /D MUDEVELOPERMODE_EXPORTS /D _WINDLL /D _MBCS /Gm- /EHsc /MT /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Release\\" /Fd"Release\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt dllmain.cpp
+         dllmain.cpp
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\MuDeveloperMode.dll" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Release\MuDeveloperMode.dll.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\MuDeveloperMode.pdb" /SUBSYSTEM:WINDOWS /OPT:REF /OPT:ICF /LTCG /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\MuDeveloperMode.lib" /MACHINE:X86 /DLL Release\CItem_.obj
+         Release\CQuery.obj
+         Release\CustomAHSever.obj
+         Release\CustomClient.obj
+         Release\CustomDSSever.obj
+         Release\CustomJobBalance.obj
+         Release\CustomJoinSever.obj
+         Release\DelayHandler.obj
+         Release\dllmain.obj
+         Release\GameFunction.obj
+         Release\GameServer.obj
+         Release\NewUIWidgetTestSystem.obj
+         Release\SQLConnect.obj
+         Release\stdafx.obj
+            正在创建库 C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\MuDeveloperMode.lib 和对象 C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\MuDeveloperMode.exp
+         正在生成代码
+         已完成代码的生成
+     1>UIControl.lib(UIMainData.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(UIMainData.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUISystem.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUISystem.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(UIControls.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(UIControls.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(UIRenderText.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(UIRenderText.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUIControlBase.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUIControlBase.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUISmallListBox.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUISmallListBox.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUIManager.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUIManager.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUI3DRenderMng.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUI3DRenderMng.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUIButton.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUIButton.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUIOptionButton.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUIOptionButton.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUICheckBox.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUICheckBox.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUIComboBox.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUIComboBox.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(stdafx.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(stdafx.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+     1>UIControl.lib(NewUISmallScrollBar.obj) : warning LNK4099: 未找到 PDB“uicontrol.pdb”(使用“UIControl.lib(NewUISmallScrollBar.obj)”或在“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\uicontrol.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+         MuDeveloperMode.vcxproj -> C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\MuDeveloperMode.dll
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /outputresource:"C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\Release\MuDeveloperMode.dll;#2" /manifest Release\MuDeveloperMode.dll.intermediate.manifest
+       FinalizeBuildStatus:
+         正在删除文件“Release\MuDeveloperMode.unsuccessfulbuild”。
+         正在对“Release\MuDeveloperMode.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“C:\Users\96425\Desktop\[新端]260426_更新_密码123\服务器端\[新端]MuDeveloperMode_源码(包含生成后的DLL)_260426_密码123\MuDeveloperMode\MuDeveloperMode.vcxproj”(rebuild 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:03.07
